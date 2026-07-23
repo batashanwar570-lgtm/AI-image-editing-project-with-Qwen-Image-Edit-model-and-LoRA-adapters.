@@ -1,0 +1,39 @@
+# Qoqnoos.App 🚀
+
+Qoqnoos.App is a modern software project focused on building digital solutions, application architecture, and intelligent systems.
+
+## 📁 Project Structure
+
+```text
+Qoqnoos.App/
+├── Core/
+│   ├── App.js
+│   └── StateManager.js
+├── UI/
+│   └── Components/
+│       ├── Button.js
+│       └── Input.js
+├── Pages/
+│   └── Home/
+├── Services/
+│   ├── API.js
+│   └── Storage.js
+├── Config/
+│   └── Constants.js
+└── index.js
+## 🛠 Technologies
+
+- JavaScript
+- Web Development
+- API Integration
+- Artificial Intelligence
+- Application Architecture
+
+## 📌 Status
+
+This project is under active development.
+
+## 👨‍💻 Developer
+
+Batashanwar  
+GitHub: https://github.com/batashanwar570-lgtm

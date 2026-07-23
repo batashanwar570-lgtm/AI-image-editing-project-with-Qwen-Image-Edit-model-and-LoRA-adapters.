@@ -1,0 +1,12 @@
+{
+  "name": "qoqnoos-app",
+  "version": "1.0.0",
+  "description": "Qoqnoos.App - Modern software project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Batashanwar",
+  "license": "MIT"
+}
